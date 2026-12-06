@@ -56,3 +56,7 @@ Costy, JSON API üzerinden ürün verilerini alarak kullanıcıların ürünleri
 
 3. Projeyi bir tarayıcıda açın. Geliştirme sırasında VS Code üzerindeki Live Server eklentisini kullanabilirsiniz.
 
+
+## ⚖️ Lisans
+
+Bu proje eğitim ve kişisel gelişim amacıyla geliştirilmiştir.
